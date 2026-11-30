@@ -72,18 +72,18 @@ publish:
 	docker compose build --pull
 	docker compose push
 
-## release:	Checkout trunk, get most recent version, create new (minor) tag, push trunk and tags
+## release:	Checkout main, get most recent version, create new (minor) tag, push main and tags
 .PHONY: release
 release:
-	git checkout trunk
+	git checkout main
 	git pull
 	dev/bump-tag.sh
-	git push origin trunk && git push --tags
+	git push origin main && git push --tags
 
-## branch:	Checkout trunk, get most recent version, create new branch based on trunk
+## branch:	Checkout main, get most recent version, create new branch based on main
 .PHONY: branch
 branch:
-	git checkout trunk
+	git checkout main
 	git pull
 	@read -p "Enter Branch Name: " branchName; \
     git checkout -b $$branchName
