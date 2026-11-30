@@ -6,11 +6,11 @@ VERSION=`git describe --abbrev=0 --tags`
 git checkout $VERSION
 LATEST_COMMIT_PREVIOUS_VERSION=`git rev-parse HEAD`
 
-git checkout trunk
+git checkout main
 LATEST_COMMIT_ON_TRUNK=`git rev-parse HEAD`
 
 if [ $LATEST_COMMIT_PREVIOUS_VERSION == $LATEST_COMMIT_ON_TRUNK ]; then
-    echo "Not tagging because there are no new commits in trunk since previous tag (${VERSION})"
+    echo "Not tagging because there are no new commits in main since previous tag (${VERSION})"
 else
     #replace . with space so can split into an array
     VERSION_BITS=(${VERSION//./ })
