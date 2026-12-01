@@ -5,7 +5,7 @@
     "devDependencies": {
         "@babel/core": "^8.1.4",
         "@babel/preset-env": "^8.1.4",
-        "@symfony/webpack-encore": "^5.3.1",
+        "@symfony/webpack-encore": "^7.2.1",
         "@tailwindcss/postcss": "^4.3.5",
         "core-js": "^3.51.0",
         "postcss": "^8.5.34",
